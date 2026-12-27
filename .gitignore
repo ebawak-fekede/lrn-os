@@ -1,0 +1,17 @@
+# Local checkouts of the upstream OSTEP repositories
+/homework/
+/projects/_upstream/
+
+# Preserved upstream git metadata for the code/ checkout
+/.upstream-git/
+
+# Compiled exercise binaries and program output
+/code/cpu-api/p1
+/code/cpu-api/p2
+/code/cpu-api/p3
+/code/cpu-api/p4
+/code/cpu-api/p4.output
+/code/intro/cpu
+/code/intro/io
+/code/intro/mem
+/code/intro/threads
