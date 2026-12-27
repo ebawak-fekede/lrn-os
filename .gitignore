@@ -1,8 +1,7 @@
-# Local checkouts of the upstream OSTEP repositories
-/homework/
+# Local checkout of the upstream OSTEP projects repository
 /projects/_upstream/
 
-# Preserved upstream git metadata for the code/ checkout
+# Preserved upstream git metadata for the code/ and homework/ checkouts
 /.upstream-git/
 
 # Compiled exercise binaries and program output
